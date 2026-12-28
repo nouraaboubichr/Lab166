@@ -76,3 +76,4 @@ Ne pas ajouter -v si les données doivent être conservées.
 
 ## Validation
 Le fichier tests/results.txt contient les résultats effectivement obtenus en local avec les distributions natives. Docker n'est pas installé dans l'environnement de préparation. Le JAR fourni est compilé hors Maven; le déploiement Compose et l'envoi de notifications externes ne sont pas testés. Les captures séparées proviennent de l'exécution réelle d'Actuator, Prometheus et Grafana.
+<img width="708" height="353" alt="image" src="https://github.com/user-attachments/assets/6583a698-7c8f-4022-bf87-40928c6521cd" />
