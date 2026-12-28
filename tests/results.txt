@@ -1,0 +1,33 @@
+Checking /workspace/scratch/972727186c21/TP16-Monitoring/prometheus/prometheus.yml
+  SUCCESS: 1 rule files found
+ SUCCESS: /workspace/scratch/972727186c21/TP16-Monitoring/prometheus/prometheus.yml is valid prometheus config file syntax
+
+Checking /workspace/scratch/972727186c21/TP16-Monitoring/prometheus/alerts.yml
+  SUCCESS: 2 rules found
+
+Checking /workspace/scratch/972727186c21/TP16-Monitoring/prometheus/prometheus-local.yml
+  SUCCESS: 1 rule files found
+ SUCCESS: /workspace/scratch/972727186c21/TP16-Monitoring/prometheus/prometheus-local.yml is valid prometheus config file syntax
+
+Checking /workspace/scratch/972727186c21/TP16-Monitoring/prometheus/alerts.yml
+  SUCCESS: 2 rules found
+
+Checking /workspace/scratch/972727186c21/TP16-Monitoring/prometheus/alerts.yml
+  SUCCESS: 2 rules found
+
+Actuator health: OK
+Actuator info : {"app": {"name": "Spring Monitoring App", "version": "1.0.0", "description": "TP16 - Supervision et Logging Spring Boot"}}
+Prometheus: OK
+Grafana: OK
+Dashboard provisionné: OK
+Cible Prometheus UP: OK
+Requêtes réelles générées : {200: 64, 500: 4}
+Compteur Prometheus : [{"metric": {"__name__": "custom_requests_count_total", "instance": "localhost:8080", "job": "spring-boot-app"}, "value": [1798491819.598, "68"]}]
+sum(rate(http_server_requests_seconds_count{uri="/process"}[1m])) = 1.1581368506912033
+sum(jvm_memory_used_bytes) = 118497200
+sum(rate(http_server_requests_seconds_count{uri="/process",status=~"5.."}[1m])) = 0.05676666666666667
+process_cpu_usage = 0.00311318656882366
+Prometheus UI : Prometheus | Alerts | Graph | Status | Help | Targets | All scrape pools | All | Unhealthy | Collapse All | Healthy | Unhealthy | Unknown | spring-boot-app (1/1 up)show less | Endpoint	State	Labels	Last Scrape	Scrape Duration	Error | http://localhost:8080/actuator/prometheus	UP	 | instance="localhost:8080"job="spring-boot-app" | 	812.000ms ago	 | 22.986ms | 	
+Grafana dashboard visible : Last 2 minutes | Refresh | 5s | État de la cible | UP | Traitements demandés | 68 | Latence moyenne | 351 ms | Uptime | 39.2 s | Requêtes HTTP / minute | Traitements/min | Mémoire JVM utilisée | heap | nonheap | CPU du processus | CPU | Erreurs HTTP 5xx / minute | Erreurs/min
+Alerte ApplicationDown firing: OK
+Validation terminée : Actuator, logs, collecte et requêtes PromQL, Grafana, alerte ApplicationDown. Docker non exécuté.
